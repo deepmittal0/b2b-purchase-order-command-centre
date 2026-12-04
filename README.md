@@ -1,5 +1,7 @@
 # B2B Purchase Order Command Centre
 
+![What is still on order? Subtract received units from ordered units to reveal the outstanding quantity. po: P10   ·   outstanding units: 24](assets/project-illustration.jpg)
+
 **Portfolio project #9**  
 **Target roles:** Operations  
 **Suggested stack:** Python, SQL, Excel
