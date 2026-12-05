@@ -1,0 +1,14 @@
+{
+  "description": "Compares ordered and received quantities to show which purchase orders still have units outstanding.",
+  "topics": [
+    "procurement",
+    "three-way-match",
+    "purchase-orders",
+    "supply-chain",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "44b89f314f53960925563ce3a8f241031da72ea4"
+}

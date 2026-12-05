@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "Matched orders": 1,
+    "Invoice holds": 2,
+    "Outstanding units": 4
+  },
+  "rows": [
+    {
+      "po": "PO01",
+      "open_units": 0,
+      "decision": "match"
+    },
+    {
+      "po": "PO02",
+      "open_units": 4,
+      "decision": "quantity hold"
+    },
+    {
+      "po": "PO03",
+      "open_units": 0,
+      "decision": "price hold"
+    }
+  ]
+}
